@@ -640,48 +640,319 @@ function MainSection1({ selectedFilter, setSelectedFilter, expandedCategories, t
             </div>
           </Collapsible.Content>
         </Collapsible.Root>
-        <div
-          className={`${selectedFilter === "design-tools" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
-          data-name="Sidebar List Item"
-          onClick={() => setSelectedFilter("design-tools")}
-        >
-          <div className="flex flex-row items-center overflow-clip rounded-[inherit] size-full">
-            <div className="content-stretch flex gap-[8px] items-center px-[8px] py-[6px] relative w-full">
-              <IconContainer5 />
-              <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "design-tools" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
-                <p className="leading-[20px]">Design Tools</p>
+        <Collapsible.Root open={expandedCategories["design-tools"]} onOpenChange={() => toggleCategory("design-tools")} className="w-full">
+          <Collapsible.Trigger asChild>
+            <div className="bg-white hover:bg-[#f4f4f5] relative rounded-[6px] shrink-0 w-full cursor-pointer transition-colors" data-name="Sidebar List Item">
+              <div className="flex flex-row items-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center px-[8px] py-[6px] relative w-full">
+                  <IconContainer5 />
+                  <div className="flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative text-[#52525c] text-[14px]">
+                    <p className="leading-[20px]">Design Tools</p>
+                  </div>
+                  <div className="bg-[rgba(255,255,255,0)] content-stretch flex items-center justify-center overflow-clip p-[2px] relative rounded-[4px] shrink-0" data-name="Button Icon">
+                    <div className={`relative shrink-0 size-[16px] transition-transform ${expandedCategories["design-tools"] ? "rotate-0" : "-rotate-90"}`} data-name="chevron-down">
+                      <div className="absolute inset-[31.25%_20%_32.5%_18.75%]" data-name="Vector">
+                        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 9.8 5.8">
+                          <path d={svgPaths.p33cce580} fill="var(--fill-0, #71717B)" id="Vector" />
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
-          </div>
-        </div>
-        <div
-          className={`${selectedFilter === "developer-tools" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
-          data-name="Sidebar List Item"
-          onClick={() => setSelectedFilter("developer-tools")}
-        >
-          <div className="flex flex-row items-center overflow-clip rounded-[inherit] size-full">
-            <div className="content-stretch flex gap-[8px] items-center px-[8px] py-[6px] relative w-full">
-              <IconContainer6 />
-              <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "developer-tools" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
-                <p className="leading-[20px]">Developer Tools</p>
+          </Collapsible.Trigger>
+          <Collapsible.Content className="w-full">
+            <div
+              className={`${selectedFilter === "design-tools-tools" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("design-tools-tools")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "design-tools-tools" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">Tools</p>
+                  </div>
+                </div>
               </div>
             </div>
-          </div>
-        </div>
-        <div
-          className={`${selectedFilter === "3d-graphics" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
-          data-name="Sidebar List Item"
-          onClick={() => setSelectedFilter("3d-graphics")}
-        >
-          <div className="flex flex-row items-center overflow-clip rounded-[inherit] size-full">
-            <div className="content-stretch flex gap-[8px] items-center px-[8px] py-[6px] relative w-full">
-              <IconContainer7 />
-              <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "3d-graphics" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
-                <p className="leading-[20px]">3D Graphics</p>
+            <div
+              className={`${selectedFilter === "design-inspiration" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("design-inspiration")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider1 />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "design-inspiration" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">Inspiration</p>
+                  </div>
+                </div>
               </div>
             </div>
-          </div>
-        </div>
+            <div
+              className={`${selectedFilter === "design-icons" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("design-icons")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider1 />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "design-icons" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">Icons</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className={`${selectedFilter === "design-marketplaces" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("design-marketplaces")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider1 />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "design-marketplaces" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">Marketplaces</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className={`${selectedFilter === "design-mockups" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("design-mockups")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider1 />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "design-mockups" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">Mockups</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className={`${selectedFilter === "design-systems" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("design-systems")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider1 />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "design-systems" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">Design Systems</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className={`${selectedFilter === "design-stock-video" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("design-stock-video")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider3 />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "design-stock-video" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">{`Stock & Video`}</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </Collapsible.Content>
+        </Collapsible.Root>
+        <Collapsible.Root open={expandedCategories["developer-tools"]} onOpenChange={() => toggleCategory("developer-tools")} className="w-full">
+          <Collapsible.Trigger asChild>
+            <div className="bg-white hover:bg-[#f4f4f5] relative rounded-[6px] shrink-0 w-full cursor-pointer transition-colors" data-name="Sidebar List Item">
+              <div className="flex flex-row items-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center px-[8px] py-[6px] relative w-full">
+                  <IconContainer6 />
+                  <div className="flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative text-[#52525c] text-[14px]">
+                    <p className="leading-[20px]">Developer Tools</p>
+                  </div>
+                  <div className="bg-[rgba(255,255,255,0)] content-stretch flex items-center justify-center overflow-clip p-[2px] relative rounded-[4px] shrink-0" data-name="Button Icon">
+                    <div className={`relative shrink-0 size-[16px] transition-transform ${expandedCategories["developer-tools"] ? "rotate-0" : "-rotate-90"}`} data-name="chevron-down">
+                      <div className="absolute inset-[31.25%_20%_32.5%_18.75%]" data-name="Vector">
+                        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 9.8 5.8">
+                          <path d={svgPaths.p33cce580} fill="var(--fill-0, #71717B)" id="Vector" />
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </Collapsible.Trigger>
+          <Collapsible.Content className="w-full">
+            <div
+              className={`${selectedFilter === "dev-tools" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("dev-tools")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "dev-tools" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">Tools</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className={`${selectedFilter === "dev-frontend" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("dev-frontend")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider1 />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "dev-frontend" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">Frontend Frameworks</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className={`${selectedFilter === "dev-backend" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("dev-backend")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider1 />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "dev-backend" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">Backend Frameworks</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className={`${selectedFilter === "dev-components" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("dev-components")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider1 />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "dev-components" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">Components</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className={`${selectedFilter === "dev-databases" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("dev-databases")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider3 />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "dev-databases" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">Databases</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </Collapsible.Content>
+        </Collapsible.Root>
+        <Collapsible.Root open={expandedCategories["3d-graphics"]} onOpenChange={() => toggleCategory("3d-graphics")} className="w-full">
+          <Collapsible.Trigger asChild>
+            <div className="bg-white hover:bg-[#f4f4f5] relative rounded-[6px] shrink-0 w-full cursor-pointer transition-colors" data-name="Sidebar List Item">
+              <div className="flex flex-row items-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center px-[8px] py-[6px] relative w-full">
+                  <IconContainer7 />
+                  <div className="flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative text-[#52525c] text-[14px]">
+                    <p className="leading-[20px]">3D Graphics</p>
+                  </div>
+                  <div className="bg-[rgba(255,255,255,0)] content-stretch flex items-center justify-center overflow-clip p-[2px] relative rounded-[4px] shrink-0" data-name="Button Icon">
+                    <div className={`relative shrink-0 size-[16px] transition-transform ${expandedCategories["3d-graphics"] ? "rotate-0" : "-rotate-90"}`} data-name="chevron-down">
+                      <div className="absolute inset-[31.25%_20%_32.5%_18.75%]" data-name="Vector">
+                        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 9.8 5.8">
+                          <path d={svgPaths.p33cce580} fill="var(--fill-0, #71717B)" id="Vector" />
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </Collapsible.Trigger>
+          <Collapsible.Content className="w-full">
+            <div
+              className={`${selectedFilter === "3d-graphics-tools" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("3d-graphics-tools")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "3d-graphics-tools" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">3D Graphics</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className={`${selectedFilter === "3d-textures" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("3d-textures")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider1 />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "3d-textures" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">Textures</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className={`${selectedFilter === "3d-assets" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("3d-assets")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider1 />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "3d-assets" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">Assets</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className={`${selectedFilter === "3d-render-engine" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("3d-render-engine")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider1 />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "3d-render-engine" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">Render Engine</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className={`${selectedFilter === "3d-game-engine" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
+              data-name="Tree Select Menu Options"
+              onClick={() => setSelectedFilter("3d-game-engine")}
+            >
+              <div className="flex flex-row items-center justify-center overflow-clip rounded-[inherit] size-full">
+                <div className="content-stretch flex gap-[8px] items-center justify-center px-[8px] relative w-full">
+                  <Divider3 />
+                  <div className={`flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center leading-[0] min-h-px min-w-px relative ${selectedFilter === "3d-game-engine" ? "text-[#09090b]" : "text-[#52525c]"} text-[14px]`}>
+                    <p className="leading-[20px]">Game Engine</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </Collapsible.Content>
+        </Collapsible.Root>
         <div
           className={`${selectedFilter === "no-code" ? "bg-[#f4f4f5]" : "bg-white"} relative rounded-[6px] shrink-0 w-full cursor-pointer hover:bg-[#f4f4f5] transition-colors`}
           data-name="Sidebar List Item"
